@@ -1,0 +1,4 @@
+__pycache__/
+.venv/
+schedule.json
+conflicts.log
